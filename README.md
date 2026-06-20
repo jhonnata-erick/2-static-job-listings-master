@@ -1,0 +1,5 @@
+This project was built as part of my Frontend Mentor learning journey. The main objective was to strengthen my JavaScript fundamentals by creating a dynamic job listings application with an interactive filtering system.
+
+The application loads job data from a JSON file and allows users to filter listings based on role, seniority level, programming languages, and tools. Throughout development, I focused on working with external data, DOM manipulation, event handling, and building a filtering system capable of managing multiple active filters simultaneously.
+
+One of the most valuable aspects of this project was learning how to generate content dynamically instead of relying on static HTML. It pushed me to think more about application logic, state management, and how different parts of the interface interact with each other.

@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+
+*{text-justify: center; font-family: 'League Spartan', sans-serif; font-weight: 500; border-radius: 0.5rem; background:none; border:none; font-size:15px; padding: 0;}
+body {margin: 0; height: 100vh;}
+.bg-header {
+    background-image: url(images/bg-header-mobile.svg);
+    height: 156px;
+    border-radius: 0;
+}
+
+/*----<colors>----*/
+
+.body-bg-color {background-color: hsl(180, 52%, 96%)}
+.item-bg-color {background-color: hsl(0, 0%, 100%)}
+.filter-bg-color {background-color: hsl(180, 8%, 52%)}
+.new-bg-color {background-color: hsl(180, 29%, 50%)}
+.featured-bg-color {background-color: hsl(180, 14%, 20%)}
+
+.fontgreen {color: hsl(180, 29%, 50%)}
+.fontblack {color:hsl(180, 14%, 20%)}
+.fontwhite {color: hsl(0, 0%, 100%)}
+
+.featured-border-color {border-left: 5px solid hsl(180, 29%, 50%)}
+
+/*----</colors>----*/
+
+button {
+    transition: background-color 0.07s ease;
+}
+.job {display:flex}
+.item {
+    display:flex;
+    flex-direction: row;
+    padding:1.5rem;
+    margin: 1.5rem 5vw;
+    box-shadow: 0 0 3.0rem hsla(180, 8%, 52%, 0.5);
+    justify-content: space-between;
+    flex-wrap:wrap;
+}
+.overview {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position:relative;
+}
+.photo {
+    height: 55px;
+    margin-right: 1.0rem;
+    position:absolute;
+    top: -50%;
+    left: 0;
+}
+.boxJOB {
+    display: block;
+    height: min-content;
+}
+
+.boxCNF {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.company {font-weight: 700;}
+.new {
+    border-radius: 1.0rem;
+    padding: 4px 10px;
+}
+.featured {
+    border-radius: 1.0rem;
+    padding: 4px 10px;
+}
+.position {
+    font-weight: 700;
+    font-size: 1.25rem;
+    transition: ease 0.07s;
+}
+.info {
+    display: flex;
+    opacity: 0.5;
+    gap: 15px;
+    list-style:none;
+}
+.breakline {
+    display: block;
+    background-color: hsla(180, 14%, 20%, 0.25);
+    height: 1px;
+    width: 100%;
+}
+.gridSKILLS {
+    display: flex;
+    flex-wrap:wrap;
+    gap:15px;
+    align-items: center;
+}
+.tag {
+    padding: 8px;
+    font-weight: 700;
+    border-radius: 0.25rem;
+    transition: ease 0.07s;
+}
+.filterBar {
+    display: none;
+    position: relative;
+    top: -3.0rem;
+    justify-content: space-between;
+}
+.filters {
+    display: flex;
+    align-items: center;
+    gap:15px;
+    flex-wrap: wrap;
+    max-width: 70%;
+    max-height: min-content;
+}
+.clearFilters {
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    min-width: max-content;
+    padding: 0 1.0rem;
+    opacity: 0.5;
+    color:hsl(180, 14%, 20%);
+    transition: ease 0.07s;
+}
+.clearFilters:hover{
+    opacity: 1.0;
+    color:hsl(180, 29%, 50%);
+    text-decoration: underline;
+    cursor: pointer;
+}
+.removeButtons {
+    align-items: center;
+    display: flex;
+}
+.remove {
+    border-radius: 0.25rem;
+    display: flex;
+    padding: 6px;
+    align-items: center;
+    justify-content: center;
+    transition: ease 0.07s;
+}
+.remove:hover {background-color: hsl(180, 14%, 20%); cursor: pointer;}
+.tag:hover {background-color: hsl(180, 29%, 50%); color: white; cursor: pointer;}
+.position:hover {color: hsl(180, 29%, 50%); cursor: pointer;}
+
+@media (min-width: 1000px) {
+
+    .photo {
+        height: 77px;
+        position:static;
+    }
+    .breakline {
+        display: none;
+    }
+    .bg-header {
+        background-image: url(images/bg-header-desktop.svg);
+    }
+}
